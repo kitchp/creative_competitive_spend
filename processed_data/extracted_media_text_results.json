@@ -1,0 +1,162 @@
+[
+  {
+    "Unnamed: 0": NaN,
+    "Unnamed: 1": NaN,
+    "Google": NaN,
+    "Unnamed: 3": NaN,
+    "Unnamed: 4": NaN,
+    "Unnamed: 5": NaN,
+    "Unnamed: 6": NaN,
+    "Unnamed: 7": NaN,
+    "Unnamed: 8": NaN,
+    "Unnamed: 9": NaN,
+    "Unnamed: 10": NaN,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": NaN,
+    "Unnamed: 1": NaN,
+    "Google": NaN,
+    "Unnamed: 3": NaN,
+    "Unnamed: 4": NaN,
+    "Unnamed: 5": NaN,
+    "Unnamed: 6": NaN,
+    "Unnamed: 7": NaN,
+    "Unnamed: 8": NaN,
+    "Unnamed: 9": NaN,
+    "Unnamed: 10": NaN,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": NaN,
+    "Unnamed: 1": NaN,
+    "Google": NaN,
+    "Unnamed: 3": NaN,
+    "Unnamed: 4": NaN,
+    "Unnamed: 5": NaN,
+    "Unnamed: 6": NaN,
+    "Unnamed: 7": NaN,
+    "Unnamed: 8": NaN,
+    "Unnamed: 9": NaN,
+    "Unnamed: 10": NaN,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": "Report Completed:",
+    "Unnamed: 1": "6/4/2025 10:33:34 EDT",
+    "Google": NaN,
+    "Unnamed: 3": NaN,
+    "Unnamed: 4": NaN,
+    "Unnamed: 5": NaN,
+    "Unnamed: 6": NaN,
+    "Unnamed: 7": NaN,
+    "Unnamed: 8": NaN,
+    "Unnamed: 9": NaN,
+    "Unnamed: 10": NaN,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": "Reported Time Period:",
+    "Unnamed: 1": "1/1/2024-12/29/2024 (B)",
+    "Google": NaN,
+    "Unnamed: 3": NaN,
+    "Unnamed: 4": NaN,
+    "Unnamed: 5": NaN,
+    "Unnamed: 6": NaN,
+    "Unnamed: 7": NaN,
+    "Unnamed: 8": NaN,
+    "Unnamed: 9": NaN,
+    "Unnamed: 10": NaN,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": NaN,
+    "Unnamed: 1": NaN,
+    "Google": NaN,
+    "Unnamed: 3": NaN,
+    "Unnamed: 4": NaN,
+    "Unnamed: 5": NaN,
+    "Unnamed: 6": NaN,
+    "Unnamed: 7": NaN,
+    "Unnamed: 8": NaN,
+    "Unnamed: 9": NaN,
+    "Unnamed: 10": NaN,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": "CREATIVE",
+    "Unnamed: 1": "PARENT",
+    "Google": "SUBSIDIARY",
+    "Unnamed: 3": "ADVERTISER",
+    "Unnamed: 4": "BRAND",
+    "Unnamed: 5": "PRODUCT",
+    "Unnamed: 6": "MEDIA GROUP",
+    "Unnamed: 7": "MEDIA",
+    "Unnamed: 8": "SUBCATEGORY",
+    "Unnamed: 9": "TIME PERIOD",
+    "Unnamed: 10": "$",
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": NaN,
+    "Unnamed: 1": "Alphabet Inc",
+    "Google": "Google",
+    "Unnamed: 3": "Google",
+    "Unnamed: 4": "Google",
+    "Unnamed: 5": "Google : Online",
+    "Unnamed: 6": "Newspaper",
+    "Unnamed: 7": "Newspapers",
+    "Unnamed: 8": "Internet Commun,Cntnt Prvdrs,Prtls,Engns (Cat)",
+    "Unnamed: 9": "YEAR 2024 (B)",
+    "Unnamed: 10": 92572.2,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": NaN,
+    "Unnamed: 1": "Alphabet Inc",
+    "Google": "Google",
+    "Unnamed: 3": "Google",
+    "Unnamed: 4": "Google Shopping",
+    "Unnamed: 5": "Google Shopping : Online",
+    "Unnamed: 6": "Newspaper",
+    "Unnamed: 7": "Newspapers",
+    "Unnamed: 8": "Internet Commun,Cntnt Prvdrs,Prtls,Engns (Cat)",
+    "Unnamed: 9": "YEAR 2024 (B)",
+    "Unnamed: 10": 53250.121,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  },
+  {
+    "Unnamed: 0": NaN,
+    "Unnamed: 1": "Alphabet Inc",
+    "Google": "Google",
+    "Unnamed: 3": "Google",
+    "Unnamed: 4": "Google Shopping",
+    "Unnamed: 5": "Google Shopping : Online",
+    "Unnamed: 6": "Newspaper",
+    "Unnamed: 7": "Newspapers",
+    "Unnamed: 8": "Internet Commun,Cntnt Prvdrs,Prtls,Engns (Cat)",
+    "Unnamed: 9": "YEAR 2024 (B)",
+    "Unnamed: 10": 53250.121,
+    "extracted_text": {
+      "error": "No media file found in row"
+    }
+  }
+]

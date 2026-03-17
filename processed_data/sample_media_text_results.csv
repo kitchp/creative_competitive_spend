@@ -1,0 +1,11 @@
+row_id,file_name,media_type,file_size_mb,media_type_detected,audio_transcription,visual_text_elements,processing_time,processing_summary,text_regions_found
+1,batch_1_creative_6_6_video_0.mp4,video,5.089531898498535,video,Please don't go I'm not going to go Please don't go Don't go with me Please don't go,15.0,0.7355389595031738,"Audio: 18 words, Visual: 15 text elements",
+2,batch_1_creative_14_14_video_0.mp4,video,2.4778499603271484,video,Who wants to see the best way to swim in the sea? Hopeless!,15.0,1.6921508312225342,"Audio: 13 words, Visual: 15 text elements",
+3,batch_2_creative_20_0_video_0.mp4,video,2.1874313354492188,video,Fighting!,0.0,1.2725279331207275,"Audio: 1 words, Visual: 0 text elements",
+4,batch_1_creative_12_12_video_0.mp4,video,15.893388748168945,video,[Audio transcription completed but no speech detected],10.0,3.5100619792938232,"Audio: 7 words, Visual: 10 text elements",
+5,batch_1_creative_11_11_video_0.mp4,video,3.704439163208008,video,"This was taken to Stages,uso Accessible comm時間 Sign up for T earlier on channel for more details Thank you Today's interview take place at Allan&T wonon",15.0,1.3378360271453857,"Audio: 26 words, Visual: 15 text elements",
+6,batch_1_creative_7_7_image_0.jpg,image,12.023885726928711,image,,,0.0,Failed to load image,0.0
+7,batch_1_creative_5_5_image_0.jpg,image,0.34531211853027344,image,,,0.00497889518737793,Found 0 potential text regions,0.0
+8,batch_1_creative_18_18_image_0.jpg,image,14.331512451171875,image,,,0.0,Failed to load image,0.0
+9,batch_1_creative_17_17_image_0.jpg,image,14.331512451171875,image,,,0.0,Failed to load image,0.0
+10,batch_1_creative_3_3_image_0.jpg,image,0.14905452728271484,image,,,0.003856182098388672,Found 13 potential text regions,13.0

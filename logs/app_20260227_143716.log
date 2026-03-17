@@ -1,0 +1,287 @@
+2026-02-27 14:37:16,343 - __main__ - INFO - Logging initialized - logs will be saved to: logs/app_20260227_143716.log
+2026-02-27 14:37:16,360 - ai_detection_consolidated - INFO - Loading Excel file: /var/folders/m8/xjjj_vfj6bvfvms_vw6ntw980000gp/T/tmp8syd8rgc.xlsx
+2026-02-27 14:37:16,361 - a_prepare_data - INFO - Starting data processing for /var/folders/m8/xjjj_vfj6bvfvms_vw6ntw980000gp/T/tmp8syd8rgc.xlsx
+2026-02-27 14:37:16,891 - a_prepare_data - INFO - Found time period information in Summary sheet
+2026-02-27 14:37:16,892 - a_prepare_data - INFO - Extracted date range: 01/09/2025 to 28/09/2025
+2026-02-27 14:37:17,367 - a_prepare_data - INFO - Header row found at index 7 (6/expected matched)
+2026-02-27 14:38:19,079 - a_prepare_data - INFO - Added hyperlink column from 'CREATIVE'
+2026-02-27 14:38:19,080 - a_prepare_data - INFO - Processing complete. Final shape: (30, 21)
+2026-02-27 14:38:19,080 - ai_detection_consolidated - INFO - Loaded 30 total rows from Excel file
+2026-02-27 14:38:19,080 - ai_detection_consolidated - INFO - Available columns: ['creative', 'ai', 'competitor', 'parent', 'subsidiary', 'advertiser', 'brand', 'product', 'subcategory', 'media_group', 'media', 'len', 'program_genre', 'program_type', 'program', 'property', 'time_period', '$', 'period_start', 'period_end', 'link']
+2026-02-27 14:38:19,081 - ai_detection_consolidated - INFO - Sample data:
+                 creative            ai competitor         parent          subsidiary advertiser      brand               product                                  subcategory media_group       media             len program_genre program_type program         property          time_period          $ period_start  period_end                                                                                                                                                link
+0     *** no headline ***  Didn't check        NaN  Anthropic PBC  SUBSIDIARY UNKNOWN     Claude     Claude     Claude : Software  Computer Software (Excl Games & Educ) (Cat)       Print  Newspapers  Not Applicable           NaN          NaN     NaN   NEW YORK TIMES  2025-09-01 00:00:00  84031.922   01/09/2025  28/09/2025  https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=1&Col=1
+1     *** no headline ***  Didn't check        NaN  Anthropic PBC  SUBSIDIARY UNKNOWN     Claude     Claude     Claude : Software  Computer Software (Excl Games & Educ) (Cat)       Print  Newspapers  Not Applicable           NaN          NaN     NaN  WASHINGTON POST  2025-09-01 00:00:00     116802   01/09/2025  28/09/2025  https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=2&Col=1
+2     *** no headline ***  Didn't check        NaN   Alphabet Inc              Google     Google  Google Ai  Google AI : Software  Computer Software (Excl Games & Educ) (Cat)       Print  Newspapers  Not Applicable           NaN          NaN     NaN  WASHINGTON POST  2025-09-01 00:00:00     116802   01/09/2025  28/09/2025  https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=3&Col=1
+2026-02-27 14:38:19,084 - core.orchestrator - INFO - Step 1: Checking all rows for keyword matches...
+2026-02-27 14:38:19,087 - core.orchestrator - INFO - Keyword check complete: 26 keyword matches, 4 rows need link access
+2026-02-27 14:38:19,088 - core.browser_worker - INFO - Config loaded from: permissions/config.json
+2026-02-27 14:38:19,089 - core.orchestrator - INFO - Initializing browser and logging in...
+2026-02-27 14:38:19,089 - core.browser_worker - INFO - Using undetected-chromedriver
+2026-02-27 14:42:27,519 - undetected_chromedriver.patcher - INFO - patching driver executable /Users/phikitch/Library/Application Support/undetected_chromedriver/undetected_chromedriver
+2026-02-27 14:42:33,990 - core.browser_worker - INFO - Undetected-chromedriver initialized
+2026-02-27 14:42:33,992 - core.browser_worker - INFO - Navigating to auth page...
+2026-02-27 14:42:39,341 - core.browser_worker - INFO - Login form found after 1 attempts
+2026-02-27 14:42:39,341 - core.browser_worker - INFO - Filling login form...
+2026-02-27 14:42:48,169 - core.browser_worker - INFO - Login successful
+2026-02-27 14:42:48,278 - core.orchestrator - INFO - Browser login successful
+2026-02-27 14:42:48,279 - core.orchestrator - INFO - Processing 4 rows that need link access...
+2026-02-27 14:42:48,280 - core.orchestrator - INFO - [ROW 3] ========== STARTING PROCESSING ==========
+2026-02-27 14:42:48,280 - core.orchestrator - INFO - [ROW 4] ========== STARTING PROCESSING ==========
+2026-02-27 14:42:48,281 - core.orchestrator - INFO - [ROW 3] Creative:    *** no headline ***...
+2026-02-27 14:42:48,281 - core.orchestrator - INFO - [ROW 4] Creative: +50% off...
+2026-02-27 14:42:48,281 - core.orchestrator - INFO - [ROW 5] ========== STARTING PROCESSING ==========
+2026-02-27 14:42:48,281 - core.orchestrator - INFO - [ROW 3] STEP 1: Checking keywords/brands in creative/product/brand...
+2026-02-27 14:42:48,281 - core.orchestrator - INFO - [ROW 6] ========== STARTING PROCESSING ==========
+2026-02-27 14:42:48,281 - core.orchestrator - INFO - [ROW 4] STEP 1: Checking keywords/brands in creative/product/brand...
+2026-02-27 14:42:48,281 - core.orchestrator - INFO - [ROW 5] Creative: 1 mes gratis +60% off...
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 3]   Creative text:    *** no headline ***
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 6] Creative: 80% less manual work...
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 4]   Creative text: +50% off
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 5] STEP 1: Checking keywords/brands in creative/product/brand...
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 3]   Product text: Amazon Web Services : Online Software Services
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 6] STEP 1: Checking keywords/brands in creative/product/brand...
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 4]   Product text: Adobe Creative Cloud Software : Online Software Services
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 5]   Creative text: 1 mes gratis +60% off
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 3]   Brand text: Amazon Web Services
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 6]   Creative text: 80% less manual work
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 4]   Brand text: Adobe Creative
+2026-02-27 14:42:48,282 - core.orchestrator - INFO - [ROW 5]   Product text: Adobe Creative Cloud Software : Online Software Services
+2026-02-27 14:42:48,283 - core.orchestrator - INFO - [ROW 3]   Keyword check (combined): ❌ No match
+2026-02-27 14:42:48,283 - core.orchestrator - INFO - [ROW 6]   Product text: Amazon Web Services : Online Software Services
+2026-02-27 14:42:48,283 - core.orchestrator - INFO - [ROW 4]   Keyword check (combined): ❌ No match
+2026-02-27 14:42:48,283 - core.orchestrator - INFO - [ROW 5]   Brand text: Adobe Creative
+2026-02-27 14:42:48,283 - core.orchestrator - INFO - [ROW 3]   Keyword check (brand): ❌ No match
+2026-02-27 14:42:48,283 - core.orchestrator - INFO - [ROW 6]   Brand text: Amazon Web Services
+2026-02-27 14:42:48,283 - core.orchestrator - INFO - [ROW 4]   Keyword check (brand): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 5]   Keyword check (combined): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 3]   Keyword check (product+creative): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 6]   Keyword check (combined): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 4]   Keyword check (product+creative): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 5]   Keyword check (brand): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 3] ❌ STEP 1 RESULT: No keyword match - continuing to creative loading...
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 6]   Keyword check (brand): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 4] ❌ STEP 1 RESULT: No keyword match - continuing to creative loading...
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 5]   Keyword check (product+creative): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 3] STEP 2: Checking media group...
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 6]   Keyword check (product+creative): ❌ No match
+2026-02-27 14:42:48,284 - core.orchestrator - INFO - [ROW 4] STEP 2: Checking media group...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 5] ❌ STEP 1 RESULT: No keyword match - continuing to creative loading...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 3]   Media group: Print
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 6] ❌ STEP 1 RESULT: No keyword match - continuing to creative loading...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 4]   Media group: Digital
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 5] STEP 2: Checking media group...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 3] ❌ STEP 2 RESULT: Not Radio - continuing to creative loading...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 6] STEP 2: Checking media group...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 4] ❌ STEP 2 RESULT: Not Radio - continuing to creative loading...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 5]   Media group: Digital
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 3] STEP 3: Loading creative page and extracting text...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 6]   Media group: Digital
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 4] STEP 3: Loading creative page and extracting text...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 5] ❌ STEP 2 RESULT: Not Radio - continuing to creative loading...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 3]   URL: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=4&Col=1
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 6] ❌ STEP 2 RESULT: Not Radio - continuing to creative loading...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 4]   URL: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=5&Col=1
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 5] STEP 3: Loading creative page and extracting text...
+2026-02-27 14:42:48,285 - core.browser_worker - INFO - Extracting media from: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=4&Col=1
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 6] STEP 3: Loading creative page and extracting text...
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 5]   URL: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=6&Col=1
+2026-02-27 14:42:48,285 - core.orchestrator - INFO - [ROW 6]   URL: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=7&Col=1
+2026-02-27 14:42:52,838 - core.browser_worker - ERROR - Error extracting media from https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=4&Col=1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,838 - core.orchestrator - INFO - [ROW 3]   Browser extraction: ❌ FAILED
+2026-02-27 14:42:52,839 - core.browser_worker - INFO - Extracting media from: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=5&Col=1
+2026-02-27 14:42:52,839 - core.orchestrator - ERROR - [ROW 3] ❌ STEP 3 RESULT: Browser extraction failed - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,839 - core.orchestrator - INFO - Completed 27/30 rows (1 link access, 26 keyword matches)
+2026-02-27 14:42:52,839 - core.browser_worker - ERROR - Error extracting media from https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=5&Col=1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,840 - core.orchestrator - INFO - [ROW 4]   Browser extraction: ❌ FAILED
+2026-02-27 14:42:52,840 - core.browser_worker - INFO - Extracting media from: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=6&Col=1
+2026-02-27 14:42:52,840 - core.orchestrator - ERROR - [ROW 4] ❌ STEP 3 RESULT: Browser extraction failed - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,840 - core.orchestrator - INFO - Completed 28/30 rows (2 link access, 26 keyword matches)
+2026-02-27 14:42:52,841 - core.browser_worker - ERROR - Error extracting media from https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=6&Col=1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,841 - core.orchestrator - INFO - [ROW 5]   Browser extraction: ❌ FAILED
+2026-02-27 14:42:52,841 - core.orchestrator - ERROR - [ROW 5] ❌ STEP 3 RESULT: Browser extraction failed - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,841 - core.browser_worker - INFO - Extracting media from: https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=7&Col=1
+2026-02-27 14:42:52,841 - core.orchestrator - INFO - Completed 29/30 rows (3 link access, 26 keyword matches)
+2026-02-27 14:42:52,841 - core.browser_worker - ERROR - Error extracting media from https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1696898&Row=7&Col=1: Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,841 - core.orchestrator - INFO - [ROW 6]   Browser extraction: ❌ FAILED
+2026-02-27 14:42:52,841 - core.orchestrator - ERROR - [ROW 6] ❌ STEP 3 RESULT: Browser extraction failed - Message: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=146.0.7680.31)
+Stacktrace:
+0   undetected_chromedriver             0x0000000104d4af38 undetected_chromedriver + 6725432
+1   undetected_chromedriver             0x0000000104d426ea undetected_chromedriver + 6690538
+2   undetected_chromedriver             0x000000010474f8f5 undetected_chromedriver + 452853
+3   undetected_chromedriver             0x0000000104722d78 undetected_chromedriver + 269688
+4   undetected_chromedriver             0x00000001047d1a98 undetected_chromedriver + 985752
+5   undetected_chromedriver             0x00000001047eb7c8 undetected_chromedriver + 1091528
+6   undetected_chromedriver             0x00000001047962b7 undetected_chromedriver + 742071
+7   undetected_chromedriver             0x0000000104797091 undetected_chromedriver + 745617
+8   undetected_chromedriver             0x0000000104d03e2c undetected_chromedriver + 6434348
+9   undetected_chromedriver             0x0000000104d081e2 undetected_chromedriver + 6451682
+10  undetected_chromedriver             0x0000000104ce4b4d undetected_chromedriver + 6306637
+11  undetected_chromedriver             0x0000000104d08c38 undetected_chromedriver + 6454328
+12  undetected_chromedriver             0x0000000104cd3f20 undetected_chromedriver + 6237984
+13  undetected_chromedriver             0x0000000104d2f8b8 undetected_chromedriver + 6613176
+14  undetected_chromedriver             0x0000000104d2fa72 undetected_chromedriver + 6613618
+15  undetected_chromedriver             0x0000000104d422f1 undetected_chromedriver + 6689521
+16  libsystem_pthread.dylib             0x00007ff812b00e4d _pthread_start + 115
+17  libsystem_pthread.dylib             0x00007ff812afc857 thread_start + 15
+
+2026-02-27 14:42:52,842 - core.orchestrator - INFO - Completed 30/30 rows (4 link access, 26 keyword matches)
+2026-02-27 14:42:52,845 - core.orchestrator - INFO - Pipeline complete. Processed 30 rows
+2026-02-27 14:42:52,937 - core.browser_worker - WARNING - Could not clean up user data directory: [Errno 2] No such file or directory: 'SharedStorage-wal'
+2026-02-27 14:42:55,121 - __main__ - INFO - Email sent successfully to philip.kitchener@sparkfoundryww.com

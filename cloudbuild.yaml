@@ -1,0 +1,59 @@
+# Cloud Build configuration for automated CI/CD
+# This file enables automatic builds and deployments when code is pushed
+
+steps:
+  # Build the Docker image
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-t'
+      - 'gcr.io/$PROJECT_ID/ai-creative-detection:$SHORT_SHA'
+      - '-t'
+      - 'gcr.io/$PROJECT_ID/ai-creative-detection:latest'
+      - '.'
+
+  # Push the image to Container Registry
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'push'
+      - '--all-tags'
+      - 'gcr.io/$PROJECT_ID/ai-creative-detection'
+
+  # Deploy to Cloud Run
+  - name: 'gcr.io/google.com/cloudsdktool/cloud-sdk'
+    entrypoint: gcloud
+    args:
+      - 'run'
+      - 'deploy'
+      - 'ai-creative-detection'
+      - '--image'
+      - 'gcr.io/$PROJECT_ID/ai-creative-detection:$SHORT_SHA'
+      - '--region'
+      - 'us-central1'
+      - '--platform'
+      - 'managed'
+      - '--allow-unauthenticated'
+      - '--memory'
+      - '4Gi'
+      - '--cpu'
+      - '2'
+      - '--timeout'
+      - '3600'
+      - '--max-instances'
+      - '10'
+      - '--port'
+      - '8080'
+
+# Images to be pushed to the registry
+images:
+  - 'gcr.io/$PROJECT_ID/ai-creative-detection:$SHORT_SHA'
+  - 'gcr.io/$PROJECT_ID/ai-creative-detection:latest'
+
+# Build options
+options:
+  machineType: 'E2_HIGHCPU_8'
+  logging: CLOUD_LOGGING_ONLY
+
+# Timeout for the entire build
+timeout: '1200s'
+

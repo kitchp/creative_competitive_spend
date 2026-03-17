@@ -1,0 +1,90 @@
+# ============================================================================
+# AI Creative Detection System - Python Dependencies
+# ============================================================================
+# Install with: pip install -r requirements.txt
+# ============================================================================
+
+# Core Dependencies
+pandas==2.3.3
+numpy>=2.0.0,<2.3.0
+openpyxl==3.1.5
+xlsxwriter==3.2.5
+
+# Web Automation & Scraping
+selenium==4.15.2
+webdriver-manager==4.0.1
+undetected-chromedriver==3.5.4
+requests==2.32.5
+beautifulsoup4==4.12.2
+lxml==4.9.3
+
+# AI & Machine Learning
+openai==1.93.0
+openai-whisper==20250625
+torch==2.8.0
+tiktoken==0.9.0
+
+# Image Processing & OCR
+opencv-python==4.12.0.88
+pillow==10.2.0
+pytesseract==0.3.10
+
+# Audio Processing (optional - for video transcription)
+speechrecognition==3.14.3
+pocketsphinx==5.0.4
+sounddevice==0.5.2
+
+# Data Processing & Analysis
+matplotlib>=3.9.0
+seaborn==0.13.2
+plotly==5.17.0
+
+# Utilities
+python-dotenv==1.0.0
+tqdm==4.67.1
+click==8.2.1
+colorama==0.4.6
+
+# Web Application Framework (kept for legacy app.py)
+streamlit==1.45.1
+
+# FastAPI backend
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+aiofiles>=23.2.1
+
+# Virtual display — runs Chrome "headed" against Xvfb inside Docker,
+# bypassing headless-Chrome bot detection on sites like Vivvix.
+# Requires xvfb system package (already present in selenium/standalone-chrome
+# base image; for Dockerfile.app add: apt-get install -y xvfb)
+pyvirtualdisplay>=3.0
+
+# Development & Testing (optional)
+pytest==7.4.3
+pytest-cov==4.1.0
+black==23.11.0
+flake8==6.1.0
+
+# Optional: Jupyter Notebook Support (optional)
+jupyter==1.0.0
+ipykernel==6.29.5
+ipython==9.2.0
+
+# ============================================================================
+# System Dependencies (must be installed separately)
+# ============================================================================
+# 1. Google Chrome Browser
+#    - Download from: https://www.google.com/chrome/
+#    - ChromeDriver is managed automatically by webdriver-manager
+#
+# 2. Tesseract OCR (optional but recommended)
+#    - macOS: brew install tesseract
+#    - Linux: sudo apt-get install tesseract-ocr
+#    - Windows: https://github.com/UB-Mannheim/tesseract/wiki
+#
+# 3. FFmpeg (optional but recommended for video processing)
+#    - macOS: brew install ffmpeg
+#    - Linux: sudo apt-get install ffmpeg
+#    - Windows: https://ffmpeg.org/download.html
+# ============================================================================

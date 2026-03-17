@@ -1,0 +1,122 @@
+[
+  {
+    "row_index": 0,
+    "creative": "   *** no headline ***",
+    "advertiser": "Google",
+    "brand": "Google Corporate",
+    "product": "Google Inc : Corporate Promotion",
+    "original_link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=1&Col=1",
+    "media_type": "Newspapers",
+    "file_type": "unknown",
+    "file_path": "temporary_media/media_0________no_headline____.mp4",
+    "content_type": "unknown",
+    "content": "[Unsupported file type: unknown]",
+    "language_detection": {
+      "detected_language": "english",
+      "confidence": 0.32
+    },
+    "translation": {
+      "original": "[Unsupported file type: unknown]",
+      "translated": "[Unsupported file type: unknown]",
+      "source_language": "english",
+      "translation_method": "none_needed"
+    },
+    "processing_timestamp": "2025-08-15T14:18:36.193532"
+  },
+  {
+    "row_index": 1,
+    "creative": "   *** no headline ***",
+    "advertiser": "Anthrop\\C",
+    "brand": "Anthrop\\C Claude Ai",
+    "product": "Anthrop\\C Claude Ai : Software",
+    "original_link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=2&Col=1",
+    "media_type": "Magazines",
+    "file_type": "unknown",
+    "file_path": "temporary_media/media_1________no_headline____.mp4",
+    "content_type": "unknown",
+    "content": "[Unsupported file type: unknown]",
+    "language_detection": {
+      "detected_language": "english",
+      "confidence": 0.32
+    },
+    "translation": {
+      "original": "[Unsupported file type: unknown]",
+      "translated": "[Unsupported file type: unknown]",
+      "source_language": "english",
+      "translation_method": "none_needed"
+    },
+    "processing_timestamp": "2025-08-15T14:18:36.860010"
+  },
+  {
+    "row_index": 2,
+    "creative": "   *** no headline ***",
+    "advertiser": "Google",
+    "brand": "Google Cloud Next Corporate",
+    "product": "Google Cloud Next : Corporate Promotion",
+    "original_link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=3&Col=1",
+    "media_type": "Newspapers",
+    "file_type": "unknown",
+    "file_path": "temporary_media/media_2________no_headline____.mp4",
+    "content_type": "unknown",
+    "content": "[Unsupported file type: unknown]",
+    "language_detection": {
+      "detected_language": "english",
+      "confidence": 0.32
+    },
+    "translation": {
+      "original": "[Unsupported file type: unknown]",
+      "translated": "[Unsupported file type: unknown]",
+      "source_language": "english",
+      "translation_method": "none_needed"
+    },
+    "processing_timestamp": "2025-08-15T14:18:37.517748"
+  },
+  {
+    "row_index": 3,
+    "creative": "   *** no headline ***",
+    "advertiser": "Google",
+    "brand": "Google Corporate",
+    "product": "Google Inc : Corporate Promotion",
+    "original_link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=4&Col=1",
+    "media_type": "Newspapers",
+    "file_type": "unknown",
+    "file_path": "temporary_media/media_3________no_headline____.mp4",
+    "content_type": "unknown",
+    "content": "[Unsupported file type: unknown]",
+    "language_detection": {
+      "detected_language": "english",
+      "confidence": 0.32
+    },
+    "translation": {
+      "original": "[Unsupported file type: unknown]",
+      "translated": "[Unsupported file type: unknown]",
+      "source_language": "english",
+      "translation_method": "none_needed"
+    },
+    "processing_timestamp": "2025-08-15T14:18:38.144074"
+  },
+  {
+    "row_index": 4,
+    "creative": "   *** no headline ***",
+    "advertiser": "Google",
+    "brand": "Google Corporate",
+    "product": "Google Inc : Corporate Promotion",
+    "original_link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=5&Col=1",
+    "media_type": "Newspapers",
+    "file_type": "unknown",
+    "file_path": "temporary_media/media_4________no_headline____.mp4",
+    "content_type": "unknown",
+    "content": "[Unsupported file type: unknown]",
+    "language_detection": {
+      "detected_language": "english",
+      "confidence": 0.32
+    },
+    "translation": {
+      "original": "[Unsupported file type: unknown]",
+      "translated": "[Unsupported file type: unknown]",
+      "source_language": "english",
+      "translation_method": "none_needed"
+    },
+    "processing_timestamp": "2025-08-15T14:18:38.800607"
+  }
+]

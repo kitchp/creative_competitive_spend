@@ -1,0 +1,14 @@
+2026-03-13 15:52:32,641 backend.main INFO  No frontend/dist found — running in API-only mode
+2026-03-13 15:57:11,975 backend.main INFO  Created job 60e3b620 for philip.kitchener@sparkfoundryww.com (54654 bytes)
+2026-03-13 15:57:13,620 backend.main INFO  [60e3b620]   5%  Loading Excel file…
+2026-03-13 15:57:13,620 ai_detection_consolidated INFO  Loading Excel file: uploads/60e3b620-d6b5-4196-869e-dc0a30268f3c/Meta_Competitive_AI_Data___Details_1752260 - December Prelim (For Bot Test).xlsx
+2026-03-13 15:57:13,621 ai_detection_consolidated ERROR  Error loading Excel file: No module named 'a_prepare_data'
+2026-03-13 15:57:13,621 backend.main ERROR  [60e3b620] Job failed: No module named 'a_prepare_data'
+Traceback (most recent call last):
+  File "/Users/phikitch/Documents/code/Meta/Competitive Spend Categorisation 2.0/backend/main.py", line 96, in _run_job
+    df = load_excel_data(file_path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/phikitch/Documents/code/Meta/Competitive Spend Categorisation 2.0/ai_detection_consolidated.py", line 1406, in load_excel_data
+    from a_prepare_data import process_data
+ModuleNotFoundError: No module named 'a_prepare_data'
+

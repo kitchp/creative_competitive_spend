@@ -1,0 +1,9 @@
+{
+  "username": "your_vivvix_username",
+  "password": "your_vivvix_password",
+  "openai_api_key": "your_openai_api_key",
+  "sender_email": "your_email@gmail.com",
+  "sender_password": "your_gmail_app_password",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587
+}

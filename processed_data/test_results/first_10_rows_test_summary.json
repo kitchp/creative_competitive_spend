@@ -1,0 +1,22 @@
+{
+  "test_info": {
+    "total_rows": 10,
+    "processed_rows": 10,
+    "failed_rows": 0,
+    "no_media_rows": 0,
+    "no_link_rows": 0,
+    "processing_time_seconds": 141.57226300239563,
+    "processing_time_formatted": "2.4 minutes",
+    "timestamp": "2025-09-01T15:03:53.178609"
+  },
+  "media_types_found": {},
+  "languages_detected": {
+    "english": 10,
+    "unknown": 3
+  },
+  "file_types_processed": {
+    "image": 5,
+    "unknown": 4,
+    "video": 4
+  }
+}

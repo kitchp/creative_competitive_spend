@@ -1,0 +1,85 @@
+version: "3.9"
+
+# =============================================================================
+# docker-compose.yml — multi-service deployment
+#
+# Services:
+#   app      — FastAPI backend + React frontend (Python only, no Chrome)
+#   selenium — Official selenium/standalone-chrome (Chrome + ChromeDriver + Grid)
+#
+# The app connects to Chrome via the Selenium WebDriver protocol over the
+# internal Docker network (http://selenium:4444/wd/hub).
+# SELENIUM_REMOTE_URL tells browser_worker.py to use webdriver.Remote
+# instead of spawning a local Chrome process.
+#
+# Usage:
+#   docker-compose up --build            # start both services
+#   docker-compose up --build -d         # detached
+#   docker-compose logs -f app           # stream app logs
+#   docker-compose logs -f selenium      # stream selenium logs
+#
+# Browser debugging (live view via noVNC):
+#   Open http://localhost:7900 in your browser (no password required)
+# =============================================================================
+
+services:
+
+  # ---------------------------------------------------------------------------
+  # Application service — FastAPI + React (Python only, no local Chrome)
+  # ---------------------------------------------------------------------------
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile.app
+    ports:
+      - "8000:8000"
+    environment:
+      # Tell browser_worker.py to use remote WebDriver
+      SELENIUM_REMOTE_URL: "http://selenium:4444"
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      # Mount credentials without rebuilding the image
+      - ./permissions:/app/permissions:ro
+      # Persist uploaded files and results across restarts
+      - app_uploads:/app/uploads
+      - app_logs:/app/logs
+    depends_on:
+      selenium:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ---------------------------------------------------------------------------
+  # Selenium service — standalone Chrome node
+  #
+  # selenium/standalone-chrome bundles:
+  #   • Google Chrome (always version-matched to ChromeDriver)
+  #   • ChromeDriver
+  #   • Selenium Grid node (WebDriver API on port 4444)
+  #   • noVNC live browser preview on port 7900
+  # ---------------------------------------------------------------------------
+  selenium:
+    image: selenium/standalone-chrome:latest
+    ports:
+      - "4444:4444"   # Selenium Grid / WebDriver API
+      - "7900:7900"   # noVNC browser preview — http://localhost:7900
+    environment:
+      # 15 concurrent Chrome sessions to match the browser pool size.
+      SE_NODE_MAX_SESSIONS: "15"
+      SE_NODE_MAX_INSTANCES: "15"
+      # Keep a session alive for up to 10 minutes of browser inactivity.
+      SE_NODE_SESSION_TIMEOUT: "600"
+      SE_VNC_NO_PASSWORD: "1"
+      # DO NOT set SE_OPTS: "--headless" — Vivvix bot-detection blocks headless Chrome.
+    # 15 Chrome instances × ~600 MB shared memory each ≈ 9 GB needed.
+    shm_size: "12gb"
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:4444/wd/hub/status"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+volumes:
+  app_uploads:
+  app_logs:

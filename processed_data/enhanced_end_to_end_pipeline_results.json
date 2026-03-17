@@ -1,0 +1,728 @@
+[
+  {
+    "row_index": 0,
+    "creative": "+50% off",
+    "advertiser": "Adobe",
+    "brand": "Adobe Creative",
+    "product": "Adobe Creative Cloud Software : Online Software Services",
+    "media": "Online Video",
+    "dollar_amount": 41.2,
+    "link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=1&Col=1",
+    "period_start": "01/09/2025",
+    "period_end": "28/09/2025",
+    "related_media_files": 0,
+    "media_processing_results": []
+  },
+  {
+    "row_index": 1,
+    "creative": "1 mes gratis +60% off",
+    "advertiser": "Adobe",
+    "brand": "Adobe Creative",
+    "product": "Adobe Creative Cloud Software : Online Software Services",
+    "media": "Online Video",
+    "dollar_amount": 41.2,
+    "link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=2&Col=1",
+    "period_start": "01/09/2025",
+    "period_end": "28/09/2025",
+    "related_media_files": 5,
+    "media_processing_results": [
+      {
+        "file_name": "batch_1_creative_14_14_video_0.mp4",
+        "media_type": "video",
+        "file_size_mb": 2.4778499603271484,
+        "processing_time": 1.7165958881378174,
+        "error": null,
+        "audio_transcription": "Music",
+        "visual_text": [],
+        "frame_ocr_results": [
+          {
+            "frame_index": 0,
+            "timestamp": 0.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 25,
+            "timestamp": 1.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 50,
+            "timestamp": 2.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 75,
+            "timestamp": 3.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 94,
+            "timestamp": 3.76,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 100,
+            "timestamp": 4.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 125,
+            "timestamp": 5.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 150,
+            "timestamp": 6.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 175,
+            "timestamp": 7.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 188,
+            "timestamp": 7.52,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 200,
+            "timestamp": 8.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 225,
+            "timestamp": 9.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 250,
+            "timestamp": 10.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 275,
+            "timestamp": 11.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 282,
+            "timestamp": 11.28,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          }
+        ]
+      },
+      {
+        "file_name": "batch_1_creative_12_12_video_0.mp4",
+        "media_type": "video",
+        "file_size_mb": 15.893388748168945,
+        "processing_time": 2.618377923965454,
+        "error": null,
+        "audio_transcription": "[Audio transcription completed but no speech detected]",
+        "visual_text": [],
+        "frame_ocr_results": [
+          {
+            "frame_index": 0,
+            "timestamp": 0.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 257,
+            "timestamp": 8.566666666666666,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 514,
+            "timestamp": 17.133333333333333,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 771,
+            "timestamp": 25.7,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 967,
+            "timestamp": 32.233333333333334,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 1028,
+            "timestamp": 34.266666666666666,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 1285,
+            "timestamp": 42.833333333333336,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 1542,
+            "timestamp": 51.4,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 1799,
+            "timestamp": 59.96666666666667,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 1934,
+            "timestamp": 64.46666666666667,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 2056,
+            "timestamp": 68.53333333333333,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 2313,
+            "timestamp": 77.1,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 2570,
+            "timestamp": 85.66666666666667,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 2827,
+            "timestamp": 94.23333333333333,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 2901,
+            "timestamp": 96.7,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          }
+        ]
+      },
+      {
+        "file_name": "batch_1_creative_11_11_video_0.mp4",
+        "media_type": "video",
+        "file_size_mb": 3.704439163208008,
+        "processing_time": 1.3986880779266357,
+        "error": null,
+        "audio_transcription": "singer",
+        "visual_text": [],
+        "frame_ocr_results": [
+          {
+            "frame_index": 0,
+            "timestamp": 0.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 25,
+            "timestamp": 1.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 50,
+            "timestamp": 2.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 75,
+            "timestamp": 3.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 93,
+            "timestamp": 3.72,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 100,
+            "timestamp": 4.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 125,
+            "timestamp": 5.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 150,
+            "timestamp": 6.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 175,
+            "timestamp": 7.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 187,
+            "timestamp": 7.48,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 200,
+            "timestamp": 8.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 225,
+            "timestamp": 9.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 250,
+            "timestamp": 10.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 275,
+            "timestamp": 11.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 281,
+            "timestamp": 11.24,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          }
+        ]
+      },
+      {
+        "file_name": "batch_1_creative_18_18_image_0.jpg",
+        "media_type": "image",
+        "file_size_mb": 14.331512451171875,
+        "processing_time": 0.0,
+        "error": null,
+        "extracted_text": "",
+        "text_regions": [],
+        "ocr_results": {}
+      },
+      {
+        "file_name": "batch_1_creative_17_17_image_0.jpg",
+        "media_type": "image",
+        "file_size_mb": 14.331512451171875,
+        "processing_time": 0.0,
+        "error": null,
+        "extracted_text": "",
+        "text_regions": [],
+        "ocr_results": {}
+      }
+    ]
+  },
+  {
+    "row_index": 2,
+    "creative": "80% less manual work",
+    "advertiser": "Amazon",
+    "brand": "Amazon Web Services",
+    "product": "Amazon Web Services : Online Software Services",
+    "media": "Online Video",
+    "dollar_amount": 2037.58,
+    "link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=3&Col=1",
+    "period_start": "01/09/2025",
+    "period_end": "28/09/2025",
+    "related_media_files": 1,
+    "media_processing_results": [
+      {
+        "file_name": "batch_2_creative_20_0_video_0.mp4",
+        "media_type": "video",
+        "file_size_mb": 2.1874313354492188,
+        "processing_time": 1.435492753982544,
+        "error": null,
+        "audio_transcription": "Done!",
+        "visual_text": [],
+        "frame_ocr_results": [
+          {
+            "frame_index": 0,
+            "timestamp": 0.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 30,
+            "timestamp": 1.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 60,
+            "timestamp": 2.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 90,
+            "timestamp": 3.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 112,
+            "timestamp": 3.7333333333333334,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 120,
+            "timestamp": 4.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 150,
+            "timestamp": 5.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 180,
+            "timestamp": 6.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 210,
+            "timestamp": 7.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 225,
+            "timestamp": 7.5,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 240,
+            "timestamp": 8.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 270,
+            "timestamp": 9.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 300,
+            "timestamp": 10.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 330,
+            "timestamp": 11.0,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          },
+          {
+            "frame_index": 337,
+            "timestamp": 11.233333333333333,
+            "extracted_text": "",
+            "ocr_engines_used": [],
+            "confidence_scores": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "row_index": 3,
+    "creative": "A Man Is Excercising",
+    "advertiser": "Microsoft",
+    "brand": "Microsoft Copilot",
+    "product": "Microsoft Copilot : Software",
+    "media": "Online Video",
+    "dollar_amount": 382.03,
+    "link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=4&Col=1",
+    "period_start": "01/09/2025",
+    "period_end": "28/09/2025",
+    "related_media_files": 1,
+    "media_processing_results": [
+      {
+        "file_name": "batch_1_creative_3_3_image_0.jpg",
+        "media_type": "image",
+        "file_size_mb": 0.14905452728271484,
+        "processing_time": 0.004152059555053711,
+        "error": null,
+        "extracted_text": "",
+        "text_regions": [
+          {
+            "x": 163,
+            "y": 764,
+            "width": 81,
+            "height": 22,
+            "area": 1782,
+            "aspect_ratio": 3.6818181818181817
+          },
+          {
+            "x": 316,
+            "y": 755,
+            "width": 21,
+            "height": 25,
+            "area": 525,
+            "aspect_ratio": 0.84
+          },
+          {
+            "x": 591,
+            "y": 754,
+            "width": 23,
+            "height": 26,
+            "area": 598,
+            "aspect_ratio": 0.8846153846153846
+          },
+          {
+            "x": 500,
+            "y": 754,
+            "width": 23,
+            "height": 26,
+            "area": 598,
+            "aspect_ratio": 0.8846153846153846
+          },
+          {
+            "x": 474,
+            "y": 754,
+            "width": 22,
+            "height": 26,
+            "area": 572,
+            "aspect_ratio": 0.8461538461538461
+          },
+          {
+            "x": 445,
+            "y": 754,
+            "width": 26,
+            "height": 26,
+            "area": 676,
+            "aspect_ratio": 1.0
+          },
+          {
+            "x": 408,
+            "y": 754,
+            "width": 21,
+            "height": 26,
+            "area": 546,
+            "aspect_ratio": 0.8076923076923077
+          },
+          {
+            "x": 379,
+            "y": 754,
+            "width": 23,
+            "height": 26,
+            "area": 598,
+            "aspect_ratio": 0.8846153846153846
+          },
+          {
+            "x": 339,
+            "y": 754,
+            "width": 23,
+            "height": 26,
+            "area": 598,
+            "aspect_ratio": 0.8846153846153846
+          },
+          {
+            "x": 289,
+            "y": 754,
+            "width": 23,
+            "height": 26,
+            "area": 598,
+            "aspect_ratio": 0.8846153846153846
+          },
+          {
+            "x": 249,
+            "y": 754,
+            "width": 23,
+            "height": 27,
+            "area": 621,
+            "aspect_ratio": 0.8518518518518519
+          },
+          {
+            "x": 221,
+            "y": 754,
+            "width": 23,
+            "height": 26,
+            "area": 598,
+            "aspect_ratio": 0.8846153846153846
+          },
+          {
+            "x": 182,
+            "y": 754,
+            "width": 22,
+            "height": 26,
+            "area": 572,
+            "aspect_ratio": 0.8461538461538461
+          },
+          {
+            "x": 156,
+            "y": 754,
+            "width": 24,
+            "height": 26,
+            "area": 624,
+            "aspect_ratio": 0.9230769230769231
+          },
+          {
+            "x": 129,
+            "y": 754,
+            "width": 25,
+            "height": 26,
+            "area": 650,
+            "aspect_ratio": 0.9615384615384616
+          },
+          {
+            "x": 581,
+            "y": 747,
+            "width": 156,
+            "height": 39,
+            "area": 6084,
+            "aspect_ratio": 4.0
+          },
+          {
+            "x": 261,
+            "y": 747,
+            "width": 35,
+            "height": 39,
+            "area": 1365,
+            "aspect_ratio": 0.8974358974358975
+          },
+          {
+            "x": 304,
+            "y": 746,
+            "width": 318,
+            "height": 40,
+            "area": 12720,
+            "aspect_ratio": 7.95
+          },
+          {
+            "x": 15,
+            "y": 746,
+            "width": 146,
+            "height": 40,
+            "area": 5840,
+            "aspect_ratio": 3.65
+          }
+        ],
+        "ocr_results": {
+          "paddleocr": {
+            "text": "",
+            "confidence": 0,
+            "error": "PaddleOCR.predict() got an unexpected keyword argument 'cls'"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "row_index": 4,
+    "creative": "A Man Is Excercising",
+    "advertiser": "Microsoft",
+    "brand": "Microsoft Copilot",
+    "product": "Microsoft Copilot : Software",
+    "media": "Online Video",
+    "dollar_amount": 2081.5,
+    "link": "https://app.vivvix.com/360/KMI/IntelliDrive/ApplUI/Pages/CreativePages/CustomReportCreativeDetail.aspx?App=23&ReportView=4&Qid=1595560&Row=5&Col=1",
+    "period_start": "01/09/2025",
+    "period_end": "28/09/2025",
+    "related_media_files": 0,
+    "media_processing_results": []
+  }
+]
